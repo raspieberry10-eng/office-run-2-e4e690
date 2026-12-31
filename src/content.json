@@ -1,0 +1,120 @@
+{
+  "brand": "Neighborhood Dental",
+  "tagline": "Your friendly dental partner in the community",
+  "theme": "emerald",
+  "notice": "",
+  "hero": {
+    "title": "Book Your Dental Appointment Online",
+    "text": "Schedule a visit with just a few clicks. Choose your doctor, clinic, date and time—fast, secure, and convenient.",
+    "cta": "Book Now"
+  },
+  "highlights": [
+    {
+      "icon": "🗓️",
+      "title": "Instant Online Booking",
+      "text": "Select your preferred doctor and clinic in real time."
+    },
+    {
+      "icon": "🔒",
+      "title": "HIPAA‑Safe",
+      "text": "All patient data is encrypted and stored securely."
+    },
+    {
+      "icon": "📱",
+      "title": "Mobile‑First Design",
+      "text": "Book from any device with fast page loads."
+    }
+  ],
+  "services": [
+    {
+      "icon": "👩‍⚕️",
+      "title": "General Dentistry",
+      "text": "Comprehensive exams, cleanings, and preventive care."
+    },
+    {
+      "icon": "🦷",
+      "title": "Restorative Dentistry",
+      "text": "Fillings, crowns, and bridges to restore your smile."
+    },
+    {
+      "icon": "✨",
+      "title": "Cosmetic Dentistry",
+      "text": "Teeth whitening and aesthetic treatments."
+    },
+    {
+      "icon": "🦷🔧",
+      "title": "Orthodontics",
+      "text": "Braces and clear aligners for straightening teeth."
+    },
+    {
+      "icon": "👶",
+      "title": "Pediatric Dentistry",
+      "text": "Gentle care for children’s dental health."
+    },
+    {
+      "icon": "🩺",
+      "title": "Emergency Care",
+      "text": "Prompt attention for urgent dental issues."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose Your Provider",
+      "text": "Select the doctor and clinic that best fit your needs."
+    },
+    {
+      "title": "Pick Date & Time",
+      "text": "Choose an available slot that works for you."
+    },
+    {
+      "title": "Submit Request",
+      "text": "Send the form and wait for the clinic to confirm your appointment."
+    }
+  ],
+  "about": {
+    "title": "About Neighborhood Dental",
+    "paragraphs": [
+      "We are a community‑focused dental practice dedicated to providing high‑quality, compassionate care. Our team combines modern technology with a personal touch to make every visit comfortable.",
+      "Our online booking system streamlines the scheduling process, letting you secure an appointment at any time, from any device."
+    ],
+    "values": [
+      {
+        "icon": "🤝",
+        "title": "Patient First",
+        "text": "Your health and comfort guide every decision we make."
+      },
+      {
+        "icon": "⚙️",
+        "title": "Innovation",
+        "text": "We leverage the latest technology for efficient, safe care."
+      },
+      {
+        "icon": "💎",
+        "title": "Quality",
+        "text": "Excellence in clinical outcomes and service."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Can I pay for my appointment online?",
+      "a": "Online payment is not available at this time; payment is handled at the clinic."
+    },
+    {
+      "q": "Can I cancel or reschedule my appointment online?",
+      "a": "Changes to appointments must be made by contacting the clinic directly."
+    },
+    {
+      "q": "Will I receive an instant confirmation?",
+      "a": "The clinic will review your request and confirm the appointment manually."
+    },
+    {
+      "q": "What information is required to book?",
+      "a": "Only your name, email, selected doctor, clinic, date, and time are needed."
+    }
+  ],
+  "contact": {
+    "title": "Get In Touch",
+    "text": "Have questions? Contact us and we’ll be happy to help."
+  }
+}
