@@ -1,0 +1,128 @@
+{
+  "title": "Dental Book",
+  "link": "Book",
+  "collections": [
+    {
+      "name": "doctors",
+      "label": "Our doctors",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "specialty",
+          "label": "Specialty",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "General Dentistry",
+            "Orthodontics",
+            "Periodontics",
+            "Pediatric Dentistry"
+          ]
+        }
+      ],
+      "seed": [
+        {
+          "name": "General Dentist"
+        },
+        {
+          "name": "Orthodontist"
+        },
+        {
+          "name": "Periodontist"
+        },
+        {
+          "name": "Pediatric Dentist"
+        }
+      ]
+    },
+    {
+      "name": "clinics",
+      "label": "Clinic locations",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "branch",
+          "label": "Branch",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "seed": [
+        {
+          "name": "Clinic A",
+          "branch": "Branch 1"
+        },
+        {
+          "name": "Clinic B",
+          "branch": "Branch 2"
+        },
+        {
+          "name": "Clinic C",
+          "branch": "Branch 3"
+        },
+        {
+          "name": "Clinic D",
+          "branch": "Branch 4"
+        }
+      ]
+    },
+    {
+      "name": "appointments",
+      "label": "Book an appointment",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "patient",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "doctor",
+          "label": "Doctor",
+          "type": "ref",
+          "required": true,
+          "from": "doctors"
+        },
+        {
+          "name": "clinic",
+          "label": "Clinic",
+          "type": "ref",
+          "required": true,
+          "from": "clinics"
+        },
+        {
+          "name": "date",
+          "label": "Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Time",
+          "type": "time",
+          "required": true
+        }
+      ],
+      "seed": []
+    }
+  ]
+}
